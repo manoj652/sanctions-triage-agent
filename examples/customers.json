@@ -1,0 +1,105 @@
+[
+  {
+    "id": "C-1001",
+    "name": "Dmitri Korsak",
+    "type": "individual",
+    "dob": "1994-07-02",
+    "nationality": [
+      "LT"
+    ],
+    "country": "LT"
+  },
+  {
+    "id": "C-1003",
+    "name": "Lena Marovic",
+    "type": "individual",
+    "dob": "1980-05-05",
+    "nationality": [
+      "RS"
+    ],
+    "country": "RS"
+  },
+  {
+    "id": "C-1005",
+    "name": "Ocean Star Seafood Ltd",
+    "type": "entity",
+    "country": "NO",
+    "reg_number": "NO-918273645"
+  },
+  {
+    "id": "C-1006",
+    "name": "Farid Nasseri",
+    "type": "individual",
+    "dob": "1969-11-30",
+    "nationality": [
+      "LB"
+    ],
+    "country": "TR"
+  },
+  {
+    "id": "C-1008",
+    "name": "Ana Maria Gonzales",
+    "type": "individual",
+    "dob": "1990-02-11",
+    "nationality": [
+      "ES"
+    ],
+    "country": "ES"
+  },
+  {
+    "id": "C-1009",
+    "name": "Victor Brenner",
+    "type": "individual",
+    "dob": "1977-09-09",
+    "nationality": [
+      "CY"
+    ],
+    "country": "CY"
+  },
+  {
+    "id": "C-1010",
+    "name": "Samir Haddad",
+    "type": "individual",
+    "dob": null,
+    "nationality": [
+      "FR"
+    ],
+    "country": "FR"
+  },
+  {
+    "id": "C-1011",
+    "name": "Omar Rahimi",
+    "type": "individual",
+    "dob": "1985",
+    "nationality": [],
+    "country": "DE"
+  },
+  {
+    "id": "C-1012",
+    "name": "Northbridge Metals Ltd",
+    "type": "entity",
+    "country": "GB",
+    "reg_number": "GB-08812345"
+  },
+  {
+    "id": "C-1013",
+    "name": "Harlow Industrial Supplies Ltd",
+    "type": "entity",
+    "country": "GB",
+    "reg_number": "GB-04455120"
+  },
+  {
+    "id": "C-1014",
+    "name": "Mira Consulting GmbH",
+    "type": "entity",
+    "country": "DE",
+    "reg_number": "DE-HRB118822"
+  },
+  {
+    "id": "C-1015",
+    "name": "Kestrel Plastics BV",
+    "type": "entity",
+    "country": "NL",
+    "reg_number": "NL-61227781"
+  }
+]

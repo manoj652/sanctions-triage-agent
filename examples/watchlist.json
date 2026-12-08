@@ -1,0 +1,157 @@
+[
+  {
+    "uid": "W-01",
+    "name": "Dmitri Valerovich KORSAK",
+    "type": "individual",
+    "programs": [
+      "CYBER"
+    ],
+    "dob": "1971-03-14",
+    "nationality": [
+      "RU"
+    ],
+    "countries": [
+      "RU"
+    ]
+  },
+  {
+    "uid": "W-02",
+    "name": "GOLDEN CRESCENT GENERAL TRADING LLC",
+    "type": "entity",
+    "programs": [
+      "PROLIFERATION"
+    ],
+    "countries": [
+      "AE"
+    ],
+    "aliases": [
+      "Golden Crescent FZE"
+    ]
+  },
+  {
+    "uid": "W-03",
+    "name": "Lena MAROVIC",
+    "type": "individual",
+    "programs": [
+      "NARCOTICS"
+    ],
+    "dob": "1980-05-05",
+    "nationality": [
+      "RS"
+    ],
+    "countries": [
+      "RS",
+      "ME"
+    ]
+  },
+  {
+    "uid": "W-04",
+    "name": "Ivan Sergeyevich PETROV",
+    "type": "individual",
+    "programs": [
+      "CYBER"
+    ],
+    "dob": "1965-1968",
+    "nationality": [
+      "RU"
+    ]
+  },
+  {
+    "uid": "W-05",
+    "name": "OCEAN STAR",
+    "type": "vessel",
+    "programs": [
+      "COUNTRY-PROGRAM"
+    ],
+    "remarks": "IMO 9187334; tanker"
+  },
+  {
+    "uid": "W-06",
+    "name": "Farid NASSERI",
+    "type": "individual",
+    "programs": [
+      "TERRORISM"
+    ],
+    "dob": "1969-11-30",
+    "nationality": [
+      "LB"
+    ],
+    "countries": [
+      "LB",
+      "TR"
+    ]
+  },
+  {
+    "uid": "W-08",
+    "name": "Anna Maria GONZALEZ",
+    "type": "individual",
+    "programs": [
+      "NARCOTICS"
+    ],
+    "dob": "1958-08-21",
+    "nationality": [
+      "VE"
+    ],
+    "countries": [
+      "VE"
+    ]
+  },
+  {
+    "uid": "W-09",
+    "name": "Viktor Anatolyevich SOKOLOV",
+    "type": "individual",
+    "programs": [
+      "CYBER"
+    ],
+    "aliases": [
+      "Victor Brenner",
+      "Viktor Brener"
+    ],
+    "dob": "1977-09-09",
+    "nationality": [
+      "RU",
+      "CY"
+    ],
+    "countries": [
+      "CY"
+    ]
+  },
+  {
+    "uid": "W-10",
+    "name": "Samir HADDAD",
+    "type": "individual",
+    "programs": [
+      "TERRORISM"
+    ],
+    "dob": "1961",
+    "nationality": [
+      "SY"
+    ]
+  },
+  {
+    "uid": "W-11",
+    "name": "Omar RAHIMI",
+    "type": "individual",
+    "programs": [
+      "NARCOTICS"
+    ],
+    "dob": "1983",
+    "nationality": [
+      "AF"
+    ]
+  },
+  {
+    "uid": "W-12",
+    "name": "NORTHBRIDGE METALS",
+    "type": "entity",
+    "programs": [
+      "PROLIFERATION"
+    ],
+    "countries": [
+      "CY"
+    ],
+    "reg_numbers": [
+      "CY-HE299120"
+    ]
+  }
+]

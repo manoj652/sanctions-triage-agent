@@ -1,0 +1,29 @@
+# Example: screen each payment batch from the gateway and triage the alerts.
+# Copy into .github/workflows/ of a private financial-crime repository.
+name: Screen and triage payments
+
+on:
+  schedule:
+    - cron: "0 13-23 * * 1-5"   # hourly
+  workflow_dispatch:
+
+jobs:
+  service:
+    runs-on: ubuntu-latest
+    env:
+      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      SANCTRI_HOME: ops-data
+      SANCTRI_ANALYSTS: ${{ vars.SANCTRI_ANALYSTS }}   # people who may take L2 and QA decisions
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install "sanctions-triage-agent[claude] @ git+https://github.com/manoj652/sanctions-triage-agent"
+      # Payment batches (JSON) land in ops-data/inbox; the watchlist and KYC extract in ops-data/reference.
+      - run: sanctri watch ops-data/inbox --reference ops-data/reference --once
+      - run: sanctri alerts > alerts.txt
+      - run: sanctri verify-audit
+      - uses: actions/upload-artifact@v4
+        with: { name: sanctions-alerts, path: "alerts.txt\nops-data/audit.jsonl" }
+      # Analysts decide escalations with `sanctri decide` or POST /alerts/{id}/decision;
+      # held payments are released or blocked only by those decisions.
